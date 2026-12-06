@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>低德导航</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232464e8'/%3E%3Cpath d='m7 14 19-8-7 19-3-8Z' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="map.js"></script>
+  <script defer src="service.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div id="interface" class="interface">
+    <header class="topbar">
+      <button id="brand" class="brand" type="button" aria-label="低德导航首页">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.7 10.3 19.8 4.1l-5.5 15.1-2.5-6.7-7.1-2.2Z" fill="currentColor"/><path d="m11.8 12.5 4.5-4.6" stroke="#93bdff" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+        <span>低德导航</span>
+      </button>
+      <nav class="top-nav" aria-label="服务">
+        <button id="map-tab" type="button" aria-pressed="false">地图</button>
+        <button id="taxi-tab" type="button" aria-pressed="true">打车</button>
+      </nav>
+      <button id="header-location" class="header-location" type="button" aria-label="回到家门口"><span id="header-location-icon" aria-hidden="true"></span><span>家门口</span></button>
+    </header>
+    <main class="workspace" aria-label="低德导航地图与打车">
+      <div id="map" class="map" aria-label="城区地图"></div>
+      <aside id="panel" class="panel" aria-label="打车服务"></aside>
+      <div class="map-controls" aria-label="地图控制">
+        <button id="locate" class="map-control locate" type="button" title="返回家门口" aria-label="返回家门口"></button>
+        <div class="zoom-controls">
+          <button id="zoom-in" class="map-control" type="button" title="放大" aria-label="放大"></button>
+          <button id="zoom-out" class="map-control" type="button" title="缩小" aria-label="缩小"></button>
+        </div>
+      </div>
+      <div class="map-credit" aria-hidden="true">低德地图</div>
+      <div id="announcement" class="sr-only" aria-live="polite"></div>
+    </main>
+  </div>
+  <div id="ending" class="ending" hidden>
+    <div class="ending-shade"></div>
+    <section id="receipt" class="receipt" role="status" hidden></section>
+    <div id="blood" class="blood" aria-hidden="true"></div>
+    <p id="death" class="death" role="status" hidden>YOU DIED</p>
+  </div>
+</body>
+</html>
